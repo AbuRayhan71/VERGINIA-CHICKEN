@@ -175,6 +175,62 @@
     .menu-category.drinks h3,.menu-category.drinks .category-image{grid-column:1/-1}
     @media(max-width:850px){.menu-category,.menu-category.drinks{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.menu-category .category-image{height:240px}}
     @media(max-width:620px){.menu-category,.menu-category.drinks{grid-template-columns:1fr 1fr;margin-bottom:38px}.menu-category .category-image{height:190px}.menu-item{min-height:90px;padding:12px;align-items:flex-start;flex-direction:column;gap:8px}.menu-item span:first-child{padding:0;font-size:13px}.menu-price{margin:0;font-size:12px}.menu-shortcuts a{font-size:10px;padding:9px 12px}}
+    :root{--ink:#161616;--paper:#161616;--cream:#221f1d;--red:#d92323;--gold:#f5c731;--muted:#d6d0c4;--line:#a48b4b}
+    body{background:var(--paper);color:#fff}
+    .nav{height:104px;background:var(--paper)}
+    .section,.social,.visit{color:#fff}
+    .section h2,.story-copy h2,.social-top h2{color:#fff}
+    .section-intro,.story-copy p,.point span,.footer-note{color:var(--muted)}
+    .ticker{background:var(--gold);color:var(--ink)}
+    .ticker-item i{color:var(--red)}
+    .story{background:var(--cream);color:#fff}
+    .visit-card{background:var(--cream);color:#fff;border:1px solid var(--line)}
+    .visit-card .eyebrow{color:var(--gold)}
+    .visit-card p{color:var(--muted)}
+    .visit-info{border-color:#a48b4b80}
+    .info-row{border-color:#a48b4b66}
+    .info-row span:first-child{color:var(--muted)}
+    .button.light{background:var(--red);color:#fff}
+    .button.light:hover{background:#a61717;color:#fff}
+    .button.outline{border-color:var(--gold);color:#fff}
+    .button.outline:hover{background:#f5c7311f}
+    footer{background:var(--ink);border-top:1px solid var(--line)}
+    .menu-category h3{color:#fff;border-color:var(--line)}
+    .menu-item{background:var(--cream);border-color:#a48b4b55}
+    .menu-item span:first-child{color:#fff}
+    .menu-price{background:var(--gold);color:var(--ink)}
+    .menu-shortcuts a{border-color:#a48b4b80;color:var(--muted)}
+    .menu-shortcuts a:hover,.menu-shortcuts a:focus-visible{background:var(--red);border-color:var(--red);color:#fff}
+    .menu-foot .button,.nav-cta{background:var(--red);color:#fff}
+    .nav-cta:hover,.menu-foot .button:hover{background:#a61717;color:#fff}
+    .top-link{background:var(--gold);color:var(--ink)}
+    .social-tile:after{background:#161616c9}
+    @keyframes hero-photo-in{from{opacity:.45;transform:scale(1.035)}to{opacity:1;transform:scale(1)}}
+    @keyframes stamp-float{0%,100%{translate:0 0}50%{translate:0 -7px}}
+    .hero-image{animation:hero-photo-in 1.05s cubic-bezier(.2,.7,.2,1) both}
+    .hero-stamp{animation:stamp-float 4.5s ease-in-out 1.1s infinite}
+    .brand-logo{transition:transform .3s ease,box-shadow .3s ease}
+    .brand:hover .brand-logo{transform:rotate(-3deg) scale(1.045);box-shadow:0 0 0 3px var(--gold),0 8px 22px #0008}
+    .nav-cta,.button,.menu-shortcuts a{transition:transform .22s ease,background-color .22s ease,border-color .22s ease,color .22s ease,box-shadow .22s ease}
+    .nav-cta:hover,.button:hover{transform:translateY(-2px);box-shadow:0 8px 18px #0003}
+    .menu-category .category-image{transition:background-size .4s ease,filter .4s ease;filter:saturate(.92)}
+    .menu-category:hover .category-image{filter:saturate(1.08)}
+    .reveal{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1)}
+    .reveal.is-visible{opacity:1;transform:translateY(0)}
+    @media(prefers-reduced-motion:reduce){.hero-image,.hero-stamp{animation:none!important}.brand-logo,.nav-cta,.button,.menu-shortcuts a,.menu-category .category-image{transition:none!important}.reveal{opacity:1;transform:none;transition:none!important}}
+    .nav{height:122px}
+    .brand-logo{width:100px;height:100px}
+    .footer-inner .brand-logo{width:72px;height:72px}
+    @media(max-width:850px){.nav{height:110px}.brand-logo{width:90px;height:90px}}
+    @media(max-width:620px){.nav{height:94px}.brand-logo{width:78px;height:78px}.footer-inner .brand-logo{width:64px;height:64px}.nav-links{top:93px}}
+    .brand-logo{width:84px;height:84px;box-shadow:0 0 0 2px var(--gold),0 5px 18px #0006}
+    .footer-inner .brand-logo{width:64px;height:64px}
+    .nav-cta,.button{background:var(--red);color:#fff}
+    .nav-cta:hover,.button:hover{background:#a92323;color:#fff}
+    .menu-price{background:var(--gold)}
+    .menu-item:hover,.menu-shortcuts a:hover,.menu-shortcuts a:focus-visible{border-color:var(--red)}
+    @media(max-width:850px){.nav{height:98px}.brand-logo{width:78px;height:78px}}
+    @media(max-width:620px){.nav{height:82px}.brand-logo{width:68px;height:68px}.footer-inner .brand-logo{width:58px;height:58px}}
   </style>
 </head>
 <body>
@@ -309,7 +365,7 @@
     document.querySelectorAll("[data-lang]").forEach(button=>button.addEventListener("click",()=>setLanguage(button.dataset.lang)));
     let savedLanguage="fr";try{savedLanguage=localStorage.getItem("verginia-language")||"fr"}catch(error){}
     setLanguage(savedLanguage);
-    document.querySelectorAll(".menu-item,.story-grid,.visit-card,.social").forEach(node=>node.classList.add("reveal"));
+    document.querySelectorAll(".hero-copy,.hero-visual,.section-head,.menu-category,.menu-item,.story-grid,.visit-card,.social").forEach(node=>node.classList.add("reveal"));
     const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("is-visible");revealObserver.unobserve(entry.target)}}),{threshold:0.12});
     document.querySelectorAll(".reveal").forEach(node=>revealObserver.observe(node));
     const toggle=document.getElementById('menu-toggle');
