@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171712">
+  <meta name="description" content="Verginia Chicken à Kénitra : plats, paninis, burgers et boissons. Retrouvez-nous rue Salah Eddine ou appelez-nous pour commander.">
+  <title>Verginia Chicken — Le goût qui rassemble</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#171712;--paper:#f7f4ed;--cream:#eee9de;--red:#c83924;--gold:#e6ad51;--muted:#77756e;--line:rgba(23,23,18,.14);--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(1180px,calc(100% - 48px));margin:auto}.eyebrow{font-size:11px;letter-spacing:.19em;text-transform:uppercase;font-weight:700}.nav{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:11px;font-weight:700;letter-spacing:-.04em;font-size:19px}.brand-mark{width:39px;height:39px;display:grid;place-items:center;background:var(--red);color:#fff;border-radius:50%;font-size:18px;font-weight:700;transform:rotate(-8deg)}.nav-links{display:flex;align-items:center;gap:34px;font-size:13px;font-weight:600}.nav-links a:not(.nav-cta){transition:color .2s}.nav-links a:hover{color:var(--red)}.nav-cta,.button{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 19px;border-radius:4px;background:var(--red);color:white;font-size:12px;font-weight:700;letter-spacing:.02em;transition:transform .2s,background .2s}.nav-cta:hover,.button:hover{background:#a72d1c;color:white;transform:translateY(-2px)}.menu-toggle{display:none;border:0;background:none;font-size:24px;color:var(--ink)}
+    .hero{min-height:610px;display:grid;grid-template-columns:1fr 1.04fr;align-items:center;gap:42px;padding:64px 0 70px}.hero-copy{padding:10px 0 10px 4px}.hero .eyebrow{color:var(--red);margin-bottom:22px}.hero h1{font-family:var(--serif);font-size:clamp(54px,7.2vw,91px);line-height:.98;letter-spacing:-.055em;margin:0 0 22px;max-width:580px}.hero h1 em{font-weight:600;color:var(--red)}.hero-copy>p{font-size:15px;line-height:1.8;color:#68665f;max-width:400px;margin:0 0 27px}.hero-actions{display:flex;align-items:center;gap:23px}.text-link{font-size:12px;font-weight:700;border-bottom:1px solid currentColor;padding:0 0 5px}.hero-note{margin-top:44px;display:flex;align-items:center;gap:13px;font-size:11px;color:var(--muted)}.note-icon{width:32px;height:32px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;color:var(--red);font-size:14px}.hero-visual{position:relative;min-height:470px}.hero-image{position:absolute;inset:0 23px 20px 18px;background:#bbb url('https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=1400&q=88') center/cover;border-radius:180px 180px 5px 5px;filter:saturate(.9)}.hero-image:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 47%,rgba(20,15,10,.23))}.hero-stamp{position:absolute;right:0;bottom:0;width:126px;height:126px;border-radius:50%;background:var(--gold);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;transform:rotate(8deg);font-size:10px;font-weight:700;line-height:1.35;letter-spacing:.08em;text-transform:uppercase}.hero-stamp strong{font-family:var(--serif);font-size:24px;letter-spacing:-.03em;text-transform:none}.hero-tag{position:absolute;left:0;bottom:44px;color:white;font-family:var(--serif);font-size:22px;font-style:italic;text-shadow:0 1px 8px #0008}
+    .ticker{background:var(--ink);color:var(--paper);overflow:hidden}.ticker-inner{display:flex;justify-content:space-around;align-items:center;gap:30px;min-height:66px;white-space:nowrap}.ticker-item{font-family:var(--serif);font-size:18px;font-style:italic}.ticker-item i{font-family:var(--sans);font-style:normal;color:var(--gold);font-size:12px;margin:0 18px}
+    .section{padding:105px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:44px}.section-head .eyebrow{color:var(--red);margin-bottom:12px}.section h2{font-family:var(--serif);font-size:clamp(40px,5vw,58px);line-height:1.05;letter-spacing:-.045em;margin:0}.section-intro{max-width:340px;color:var(--muted);font-size:13px;line-height:1.8;margin:0 0 4px}.menu-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.dish{background:#fff;min-width:0}.dish-photo{height:230px;background-size:cover;background-position:center;position:relative}.dish:nth-child(1) .dish-photo{background-image:url('https://images.unsplash.com/photo-1598103442097-8b74394b95c6?auto=format&fit=crop&w=700&q=82')}.dish:nth-child(2) .dish-photo{background-image:url('https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?auto=format&fit=crop&w=700&q=82')}.dish:nth-child(3) .dish-photo{background-image:url('https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=700&q=82')}.dish:nth-child(4) .dish-photo{background-image:url('https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=700&q=82')}.dish-num{position:absolute;top:13px;left:13px;background:var(--paper);padding:7px 9px;font-size:10px;font-weight:700}.dish-copy{padding:19px 18px 21px}.dish-copy h3{font-family:var(--serif);font-size:20px;margin:0 0 7px}.dish-copy p{font-size:11px;line-height:1.65;color:var(--muted);margin:0}.menu-foot{display:flex;justify-content:center;margin-top:36px}
+    .story{background:var(--cream)}.story-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:76px}.story-photo{height:510px;position:relative;background:url('https://images.unsplash.com/photo-1598515214211-89d3c73ae83b?auto=format&fit=crop&w=1100&q=85') center/cover}.story-photo:before{content:'';position:absolute;inset:18px -18px -18px 18px;border:1px solid rgba(200,57,36,.5);pointer-events:none}.story-copy{padding:12px 0}.story-copy .eyebrow{color:var(--red);margin-bottom:15px}.story-copy h2{max-width:450px}.story-copy p{font-size:13px;line-height:1.9;color:#6b6961;max-width:430px;margin:22px 0 28px}.story-points{display:flex;gap:28px;margin-top:36px}.point{border-top:1px solid var(--line);padding-top:13px;flex:1}.point strong{display:block;font-family:var(--serif);font-size:21px;margin-bottom:5px}.point span{font-size:10px;color:var(--muted)}
+    .visit{padding:98px 0}.visit-card{background:var(--red);color:white;padding:58px 64px;display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center;position:relative;overflow:hidden}.visit-card:after{content:'V';font:700 330px/.8 var(--serif);position:absolute;right:23%;top:15px;opacity:.07;pointer-events:none}.visit-card .eyebrow{color:#f5c18a;margin-bottom:14px}.visit-card h2{font-family:var(--serif);font-size:clamp(42px,5vw,59px);line-height:1;letter-spacing:-.04em;margin:0 0 18px;position:relative;z-index:1}.visit-card p{font-size:12px;line-height:1.8;color:#f4d8cf;max-width:365px;margin:0}.visit-info{position:relative;z-index:1;border-left:1px solid #ffffff50;padding-left:38px}.info-row{display:grid;grid-template-columns:75px 1fr;gap:10px;padding:13px 0;border-bottom:1px solid #ffffff40;font-size:12px}.info-row span:first-child{color:#f4c2af}.info-row a{text-decoration:underline;text-underline-offset:3px}.visit-actions{margin-top:22px;display:flex;gap:12px}.button.light{background:var(--paper);color:var(--ink)}.button.light:hover{background:white}.button.outline{background:transparent;border:1px solid #ffffff90}.button.outline:hover{background:#ffffff18}
+    .social{padding:30px 0 100px}.social-top{display:flex;justify-content:space-between;align-items:end;margin-bottom:24px}.social-top .eyebrow{color:var(--red);margin-bottom:8px}.social-top h2{font:600 32px var(--serif);letter-spacing:-.03em;margin:0}.social-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.social-tile{aspect-ratio:1;background-position:center;background-size:cover;position:relative;overflow:hidden}.social-tile:after{content:'@verginiachicken';position:absolute;inset:0;display:grid;place-items:center;color:#fff;background:#17171280;opacity:0;transition:opacity .2s;font-size:12px;font-weight:700}.social-tile:hover:after{opacity:1}.social-tile:nth-child(1){background-image:url('https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=500&q=80')}.social-tile:nth-child(2){background-image:url('https://images.unsplash.com/photo-1598103442097-8b74394b95c6?auto=format&fit=crop&w=500&q=80')}.social-tile:nth-child(3){background-image:url('https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?auto=format&fit=crop&w=500&q=80')}.social-tile:nth-child(4){background-image:url('https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=500&q=80')}
+    footer{background:var(--ink);color:var(--paper);padding:31px 0}.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:20px}.footer-inner .brand{font-size:16px}.footer-inner .brand-mark{width:33px;height:33px;font-size:15px}.footer-note{font-size:10px;color:#a5a298}.footer-links{display:flex;gap:21px;font-size:11px;color:#d8d5cc}.top-link{position:fixed;right:20px;bottom:20px;background:var(--gold);width:42px;height:42px;border-radius:50%;display:grid;place-items:center;z-index:5;box-shadow:0 5px 20px #0002;opacity:0;pointer-events:none;transition:opacity .2s}.top-link.show{opacity:1;pointer-events:auto}
+    .map-section{padding:0 0 84px}.map-section iframe{display:block;width:100%;height:370px;border:0;border-radius:4px;filter:saturate(.85)}
+    @media(max-width:850px){.wrap{width:min(100% - 36px,680px)}.nav{height:72px}.nav-links{gap:20px}.hero{min-height:0;grid-template-columns:1fr 1fr;gap:20px;padding:55px 0}.hero-visual{min-height:390px}.hero h1{font-size:clamp(48px,8vw,72px)}.menu-grid{grid-template-columns:repeat(2,1fr)}.dish-photo{height:245px}.story-grid{gap:45px}.story-photo{height:440px}.visit-card{padding:45px 38px;gap:30px}.visit-info{padding-left:25px}}
+    @media(max-width:620px){.wrap{width:calc(100% - 36px)}.nav-links{display:none;position:absolute;top:71px;left:0;right:0;background:var(--paper);padding:18px;z-index:10;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:18px}.nav-links.open{display:flex}.nav-links .nav-cta{text-align:center}.menu-toggle{display:block}.hero{grid-template-columns:1fr;padding:44px 0 48px;gap:35px}.hero-copy{padding:0}.hero h1{font-size:clamp(56px,16vw,78px);max-width:480px}.hero-copy>p{font-size:14px}.hero-note{margin-top:29px}.hero-visual{min-height:350px}.hero-image{inset:0 19px 18px 10px}.hero-stamp{width:100px;height:100px;font-size:8px}.hero-stamp strong{font-size:20px}.hero-tag{font-size:18px;bottom:34px}.ticker-inner{justify-content:flex-start;min-height:58px;gap:5px}.ticker-item{font-size:15px}.ticker-item i{margin:0 11px}.section{padding:72px 0}.section-head{display:block;margin-bottom:27px}.section-intro{margin-top:14px}.section h2{font-size:44px}.menu-grid{gap:11px}.dish-photo{height:170px}.dish-copy{padding:14px 12px 16px}.dish-copy h3{font-size:17px}.dish-copy p{font-size:10px}.story-grid{grid-template-columns:1fr;gap:43px}.story-photo{height:350px;margin-right:12px}.story-copy{padding:0}.story-points{gap:15px;margin-top:28px}.point strong{font-size:18px}.point span{font-size:9px}.visit{padding:70px 0}.visit-card{grid-template-columns:1fr;padding:37px 24px;gap:29px}.visit-card h2{font-size:46px}.visit-info{border-left:0;border-top:1px solid #ffffff55;padding:17px 0 0}.info-row{grid-template-columns:64px 1fr;font-size:11px}.visit-actions{flex-wrap:wrap}.button{padding:12px 14px;font-size:11px}.social{padding:5px 0 72px}.social-top{align-items:center}.social-top h2{font-size:25px}.social-grid{grid-template-columns:repeat(2,1fr);gap:8px}.footer-inner{flex-wrap:wrap}.footer-note{order:3;width:100%}.footer-links{gap:14px}.top-link{right:12px;bottom:12px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+    :root{--ink:#171714;--paper:#fffdf6;--cream:#f3efdf;--red:#d92c22;--gold:#ffd21a;--muted:#77756e;--line:rgba(23,23,20,.16);--serif:'DM Sans',Arial,sans-serif;--sans:'DM Sans',Arial,sans-serif}
+    body{background:var(--paper)}
+    .nav{width:100%;padding:0 max(24px,calc((100% - 1180px)/2));background:var(--ink);color:#fff;border:0;height:90px}
+    .brand{gap:12px;color:#fff;font-size:15px;letter-spacing:.1em;text-transform:uppercase;font-weight:800}
+    .brand-logo{width:68px;height:68px;object-fit:cover;border-radius:8px;background:#111;box-shadow:0 0 0 2px var(--gold)}
+    .brand-mark{display:none}
+    .nav-links{color:#fff;text-transform:uppercase;font-size:11px;letter-spacing:.08em}
+    .nav-links a:not(.nav-cta):hover{color:var(--gold)}
+    .nav-cta,.button{background:var(--gold);color:var(--ink);border-radius:999px;padding:15px 22px;font-weight:800;text-transform:uppercase;letter-spacing:.06em}
+    .nav-cta:hover,.button:hover{background:#ffe36b;color:var(--ink)}
+    .menu-toggle{color:#fff}
+    .hero{width:100%;max-width:none;min-height:620px;padding:70px max(24px,calc((100% - 1180px)/2));background:var(--ink);color:#fff;grid-template-columns:1fr 1.08fr;gap:55px}
+    .hero .eyebrow{color:var(--gold);font-size:11px;letter-spacing:.2em}
+    .hero h1{font-family:var(--sans);font-weight:800;text-transform:uppercase;font-size:clamp(55px,7.8vw,100px);line-height:.9;letter-spacing:-.075em}
+    .hero h1 em{color:var(--gold);font-style:normal}
+    .hero-copy>p{color:#d1d0c9;font-size:15px}
+    .hero-actions{gap:20px}
+    .hero-actions .text-link{color:#fff}
+    .hero-note{color:#c9c8c0}
+    .note-icon{border-color:#ffffff60;color:var(--gold)}
+    .hero-visual{min-height:470px}
+    .hero-image{inset:0 0 14px;background-image:url('https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=1400&q=88');border-radius:8px;filter:saturate(1.08)}
+    .hero-stamp{background:var(--gold);color:var(--ink);font-family:var(--sans);transform:rotate(6deg)}
+    .hero-tag{left:22px;bottom:38px;font-family:var(--sans);font-style:normal;font-weight:800;text-transform:uppercase;letter-spacing:.08em;font-size:13px}
+    .ticker{background:var(--gold);color:var(--ink)}
+    .ticker-item{font-family:var(--sans);font-style:normal;text-transform:uppercase;font-weight:800;font-size:13px;letter-spacing:.09em}
+    .ticker-item i{color:var(--red)}
+    .section-head .eyebrow,.story-copy .eyebrow,.social-top .eyebrow{color:var(--red)}
+    .section h2,.story-copy h2{font-family:var(--sans);font-size:clamp(40px,5vw,62px);font-weight:800;text-transform:uppercase;line-height:.96;letter-spacing:-.07em}
+    .dish{background:#f3f0e7;border-radius:8px;overflow:hidden}
+    .dish-photo{height:245px}
+    .dish-num{background:var(--gold);border-radius:999px}
+    .dish-copy h3{font-family:var(--sans);font-weight:800;text-transform:uppercase;letter-spacing:-.03em}
+    .dish-copy p{font-size:12px}
+    .story{background:var(--ink);color:#fff;overflow:hidden}
+    .story-photo{border-radius:8px}
+    .story-copy p{color:#d0cfc7}
+    .point{border-color:#ffffff50}
+    .point span{color:#c5c3ba}
+    .visit-card{background:var(--gold);color:var(--ink);border-radius:12px}
+    .visit-card:after{content:''}
+    .visit-card .eyebrow{color:#7a1b14}
+    .visit-card p{color:#514d3b}
+    .visit-info{border-color:#17171450}
+    .info-row{border-color:#17171440}
+    .info-row span:first-child{color:#625b3f}
+    .info-row a{text-decoration-thickness:1px}
+    .button.light{background:var(--ink);color:#fff}
+    .button.light:hover{background:#333}
+    .button.outline{border-color:#17171490;color:var(--ink)}
+    .button.outline:hover{background:#17171410}
+    .map-section iframe{border-radius:10px}
+    .social-top h2{font-family:var(--sans);font-weight:800;text-transform:uppercase;letter-spacing:-.06em}
+    .footer-inner .brand-logo{width:53px;height:53px}
+    .footer-note{color:#b7b5ad}
+    @media(max-width:850px){.nav{padding-left:18px;padding-right:18px}.hero{width:100%;padding:54px 24px;gap:26px}.hero h1{font-size:clamp(48px,8vw,74px)}}
+    @media(max-width:620px){.nav{height:76px}.brand-logo{width:54px;height:54px}.nav-links{top:75px;background:var(--ink);color:white}.hero{padding:45px 18px 50px}.hero h1{font-size:clamp(52px,15vw,76px)}.hero-visual{min-height:330px}.hero-image{inset:0 8px 12px 0}.hero-stamp{right:-2px}.hero-tag{left:14px}.ticker-inner{justify-content:flex-start}.ticker-item{font-size:11px}.section h2,.story-copy h2{font-size:42px}.visit-card{border-radius:9px}.visit-info{border-color:#17171450}.social-top h2{font-size:25px}}
+    .menu-catalog{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+    .menu-category{padding:25px 26px 18px;background:#171714;color:#fff;border-radius:10px;position:relative;overflow:hidden}
+    .menu-category:after{content:'';position:absolute;width:160px;height:160px;border:1px solid #ffffff18;border-radius:50%;right:-60px;top:-60px;box-shadow:0 0 0 20px #ffffff08,0 0 0 42px #ffffff05;pointer-events:none}
+    .menu-category h3{margin:0 0 15px;color:var(--gold);font-size:17px;text-transform:uppercase;letter-spacing:.1em;font-weight:800}
+    .menu-item{position:relative;z-index:1;display:flex;align-items:baseline;gap:8px;padding:10px 0;border-bottom:1px solid #ffffff22;font-size:13px}
+    .menu-item:last-child{border-bottom:0}
+    .menu-item span:first-child{flex:1}
+    .menu-price{white-space:nowrap;background:var(--gold);color:var(--ink);font-size:11px;font-weight:800;padding:5px 9px;border-radius:999px}
+    .menu-category.drinks{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;column-gap:35px}
+    .menu-category.drinks h3{grid-column:1/-1}
+    .menu-category.drinks .menu-item:nth-last-child(-n+3){border-bottom:0}
+    @media(max-width:620px){.menu-catalog{grid-template-columns:1fr;gap:12px}.menu-category{padding:22px 18px 14px}.menu-category.drinks{grid-column:auto;display:block}.menu-category.drinks h3{grid-column:auto}.menu-category.drinks .menu-item:nth-last-child(-n+3){border-bottom:1px solid #ffffff22}.menu-category.drinks .menu-item:last-child{border-bottom:0}}
+    .language-switch{display:flex;align-items:center;gap:3px;padding:4px;background:#ffffff14;border:1px solid #ffffff28;border-radius:999px;flex-shrink:0}
+    .language-switch button{border:0;border-radius:999px;background:transparent;color:#deded8;padding:7px 9px;font-size:10px;font-weight:800;letter-spacing:.04em;cursor:pointer;min-width:34px}
+    .language-switch button[aria-pressed="true"]{background:var(--gold);color:var(--ink)}
+    .language-switch button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+    [dir="rtl"] body{text-align:right}
+    [dir="rtl"] .hero-copy{padding:10px 4px 10px 0}
+    [dir="rtl"] .hero-tag{left:auto;right:22px}
+    [dir="rtl"] .visit-info{border-left:0;border-right:1px solid #17171450;padding-left:0;padding-right:38px}
+    [dir="rtl"] .visit-card:after{right:auto;left:23%}
+    [dir="rtl"] .menu-item{direction:rtl}
+    [dir="rtl"] .menu-price{direction:ltr}
+    [dir="rtl"] .story-photo:before{inset:18px 18px -18px -18px}
+    [dir="rtl"] .story-points{direction:rtl}
+    [dir="rtl"] .footer-inner,[dir="rtl"] .footer-links{direction:rtl}
+    [dir="rtl"] .ticker-inner{direction:rtl}
+    [dir="rtl"] .hero-actions,[dir="rtl"] .visit-actions{direction:rtl}
+    [dir="rtl"] .top-link{right:auto;left:20px}
+    @media(max-width:850px){.language-switch{margin-left:auto;margin-right:9px}[dir="rtl"] .language-switch{margin-right:auto;margin-left:9px}[dir="rtl"] .visit-info{padding-right:25px}}
+    @media(max-width:620px){.language-switch{gap:0;padding:3px;margin-right:6px}.language-switch button{min-width:30px;padding:7px 6px;font-size:9px}[dir="rtl"] .language-switch{margin-left:6px;margin-right:0}[dir="rtl"] .visit-info{border-right:0;padding-right:0}.nav-links{direction:inherit}}
+    .promo-video{display:grid;grid-template-columns:1fr minmax(250px,340px);gap:48px;align-items:center;background:var(--ink);color:#fff;padding:48px 56px;margin-top:54px;margin-bottom:36px;border-radius:12px}
+    .promo-video .eyebrow{color:var(--gold);margin-bottom:14px}
+    .promo-video h2{font:800 clamp(35px,4.5vw,56px)/.98 var(--sans);text-transform:uppercase;letter-spacing:-.07em;margin:0 0 15px}
+    .promo-video p{max-width:440px;color:#d1d0c9;line-height:1.75;font-size:14px;margin:0 0 24px}
+    .promo-video .button{width:max-content}
+    .promo-video video{display:block;width:100%;max-height:600px;aspect-ratio:768/1100;object-fit:cover;object-position:top;background:#080807;border:2px solid var(--gold);border-radius:9px}
+    [dir="rtl"] .promo-video{direction:rtl}
+    @media(max-width:850px){.promo-video{grid-template-columns:1fr minmax(220px,300px);gap:28px;padding:38px}}
+    @media(max-width:620px){.promo-video{grid-template-columns:1fr;margin:32px 18px;padding:28px 22px;gap:24px}.promo-video video{width:min(100%,310px);margin:auto}.promo-video h2{font-size:38px}}
+  </style>
+</head>
+<body>
+  <header class="wrap nav">
+    <a class="brand" href="#accueil" aria-label="Verginia Chicken, accueil"><img class="brand-logo" src="pic_verginia-chik.jpg" alt="Logo Verginia Chicken"><span>Chicken</span></a>
+    <nav class="nav-links" id="nav-links" aria-label="Navigation principale" data-i18n-aria="nav_label">
+      <a href="#carte" data-i18n="nav_menu">La carte</a><a href="#video" data-i18n="nav_video">La vidéo</a><a href="#maison" data-i18n="nav_story">Notre maison</a><a href="#visiter" data-i18n="nav_find">Nous trouver</a>
+      <a class="nav-cta" href="tel:+212537324923"><span data-i18n="nav_order">Commander</span> <span aria-hidden="true">↗</span></a>
+    </nav>
+    <div class="language-switch" role="group" aria-label="Choisir la langue" data-i18n-aria="language_label">
+      <button type="button" data-lang="fr" aria-pressed="true">FR</button><button type="button" data-lang="ar" aria-pressed="false">العربية</button><button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Ouvrir le menu" data-i18n-aria="menu" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <section class="wrap hero" id="accueil">
+      <div class="hero-copy">
+        <div class="eyebrow" data-i18n="hero_eyebrow">Le poulet comme on l’aime · Kénitra</div>
+        <h1><span data-i18n="hero_title">Le goût qui <em>rassemble.</em></span></h1>
+        <p data-i18n="hero_copy">Une envie de poulet rôti, de pizza généreuse ou d’un bon plat à partager ? Chez Verginia, on met du cœur dans chaque assiette.</p>
+        <div class="hero-actions"><a class="button" href="#carte"><span data-i18n="hero_menu_cta">Découvrir la carte</span> <span aria-hidden="true">↘</span></a><a class="text-link" href="#visiter" data-i18n="hero_visit_cta">Passer nous voir</a></div>
+        <div class="hero-note"><span class="note-icon">✳</span><span data-i18n="hero_note">À savourer sur place, à emporter ou livré</span></div>
+      </div>
+      <div class="hero-visual" aria-label="Poulet croustillant servi à table" data-i18n-aria="hero_image_alt">
+        <div class="hero-image"></div><div class="hero-tag" data-i18n="hero_tag">Fait pour être partagé</div>
+        <div class="hero-stamp"><strong data-i18n="stamp_good">Bon</strong><span data-i18n="stamp_moment">moment</span><span data-i18n="stamp_taste">bon goût</span><span data-i18n="stamp_always">depuis toujours</span></div>
+      </div>
+    </section>
+
+    <section class="wrap promo-video" id="video" aria-labelledby="promo-video-title">
+      <div><div class="eyebrow" data-i18n="video_eyebrow">Verginia en vidéo</div><h2 id="promo-video-title" data-i18n="video_title">Les bonnes envies, en mouvement.</h2><p data-i18n="video_copy">Découvrez les plats, paninis et burgers de Verginia Chicken à Kénitra.</p><a class="button" href="#carte"><span data-i18n="video_cta">Voir la carte</span> ↘</a></div>
+      <video controls playsinline preload="metadata" aria-label="Vidéo de présentation de Verginia Chicken" data-i18n-aria="video_alt"><source src="verginia-promo.mp4" type="video/mp4"><span data-i18n="video_fallback">Votre navigateur ne peut pas lire cette vidéo.</span></video>
+    </section>
+
+    <div class="ticker" aria-label="Nos spécialités" data-i18n-aria="specialties_label"><div class="wrap ticker-inner"><span class="ticker-item" data-i18n="specialty_chicken">Poulet rôti <i>✳</i></span><span class="ticker-item" data-i18n="specialty_pizza">Pizzas <i>✳</i></span><span class="ticker-item" data-i18n="specialty_pasta">Pâtes gourmandes <i>✳</i></span><span class="ticker-item" data-i18n="specialty_salad">Salades fraîches <i>✳</i></span></div></div>
+
+    <section class="wrap section" id="carte">
+      <div class="section-head"><div><div class="eyebrow" data-i18n="menu_eyebrow">Fait pour se faire plaisir</div><h2 data-i18n="menu_title">La carte<br>Verginia.</h2></div><p class="section-intro" data-i18n="menu_intro">Plats généreux, paninis grillés et burgers à partager. Tous les prix sont en dirhams marocains.</p></div>
+      <div class="menu-catalog">
+        <section class="menu-category" aria-labelledby="menu-plats"><h3 id="menu-plats" data-i18n="menu_dishes">Nos plats</h3>
+          <div class="menu-item"><span data-i18n="dish_chicken_skewers">Plat brochette poulet</span><span class="menu-price" data-price="50">50 DH</span></div>
+          <div class="menu-item"><span data-i18n="dish_sausage_skewers">Plat brochette saucisses</span><span class="menu-price" data-price="50">50 DH</span></div>
+          <div class="menu-item"><span data-i18n="dish_beef">Émincé de viande</span><span class="menu-price" data-price="60">60 DH</span></div>
+          <div class="menu-item"><span data-i18n="dish_escalope">Plat escalope</span><span class="menu-price" data-price="45">45 DH</span></div>
+          <div class="menu-item"><span data-i18n="dish_chicken">Émincé de poulet</span><span class="menu-price" data-price="55">55 DH</span></div>
+          <div class="menu-item"><span data-i18n="dish_mixed_skewers">Plat brochette mixte (5)</span><span class="menu-price" data-price="75">75 DH</span></div>
+          <div class="menu-item"><span data-i18n="dish_cordon_bleu">Cordon bleu</span><span class="menu-price" data-price="55">55 DH</span></div>
+          <div class="menu-item"><span data-i18n="dish_mixed">Émincé mixte</span><span class="menu-price" data-price="70">70 DH</span></div>
+          <div class="menu-item"><span data-i18n="dish_liver">Plat foie</span><span class="menu-price" data-price="60">60 DH</span></div>
+        </section>
+        <section class="menu-category" aria-labelledby="menu-panini"><h3 id="menu-panini" data-i18n="menu_paninis">Nos paninis</h3>
+          <div class="menu-item"><span data-i18n="panini_seafood">Panini fruits de mer</span><span class="menu-price" data-price="45">45 DH</span></div>
+          <div class="menu-item"><span data-i18n="panini_mixed">Panini mixte</span><span class="menu-price" data-price="30">30 DH</span></div>
+          <div class="menu-item"><span data-i18n="panini_chicken">Panini poulet</span><span class="menu-price" data-price="25">25 DH</span></div>
+          <div class="menu-item"><span data-i18n="panini_bolognese">Panini bolognaise</span><span class="menu-price" data-price="25">25 DH</span></div>
+          <div class="menu-item"><span data-i18n="panini_tuna">Panini thon</span><span class="menu-price" data-price="25">25 DH</span></div>
+        </section>
+        <section class="menu-category" aria-labelledby="menu-burgers"><h3 id="menu-burgers" data-i18n="menu_burgers">Nos burgers</h3>
+          <div class="menu-item"><span data-i18n="burger_simple">Burger simple</span><span class="menu-price" data-price="25">25 DH</span></div>
+          <div class="menu-item"><span data-i18n="burger_cheese">Cheeseburger</span><span class="menu-price" data-price="30">30 DH</span></div>
+          <div class="menu-item"><span data-i18n="burger_super">Superburger</span><span class="menu-price" data-price="45">45 DH</span></div>
+          <div class="menu-item"><span data-i18n="burger_royal">Royal Chicken Burger</span><span class="menu-price" data-price="45">45 DH</span></div>
+          <div class="menu-item"><span data-i18n="burger_chicken">Chicken Burger</span><span class="menu-price" data-price="30">30 DH</span></div>
+        </section>
+        <section class="menu-category" aria-labelledby="menu-tradition"><h3 id="menu-tradition" data-i18n="menu_classics">Les classiques</h3>
+          <div class="menu-item"><span data-i18n="tajine">Tajine viande hachée Pil-Pil</span><span class="menu-price" data-price="40">40 DH</span></div>
+          <div class="menu-item"><span data-i18n="couscous">Couscous</span><span class="menu-price" data-price="40">40 DH</span></div>
+        </section>
+        <section class="menu-category drinks" aria-labelledby="menu-boissons"><h3 id="menu-boissons" data-i18n="menu_drinks">Boissons</h3>
+          <div class="menu-item"><span data-i18n="drink_coffee">Café capsules</span><span class="menu-price" data-price="12">12 DH</span></div>
+          <div class="menu-item"><span data-i18n="drink_oulmes_half">Oulmes · ½ L</span><span class="menu-price" data-price="8">8 DH</span></div>
+          <div class="menu-item"><span data-i18n="drink_oulmes_litre">Oulmes · 1 L</span><span class="menu-price" data-price="12">12 DH</span></div>
+          <div class="menu-item"><span data-i18n="drink_lemonade">Limonade</span><span class="menu-price" data-price="12">12 DH</span></div>
+          <div class="menu-item"><span data-i18n="drink_water_half">Eau minérale · ½ L</span><span class="menu-price" data-price="8">8 DH</span></div>
+          <div class="menu-item"><span data-i18n="drink_water_large">Eau minérale · 1,5 L</span><span class="menu-price" data-price="12">12 DH</span></div>
+          <div class="menu-item"><span data-i18n="drink_tea">Thé vert</span><span class="menu-price" data-price="12">12 DH</span></div>
+        </section>
+      </div>
+      <div class="menu-foot"><a class="button" href="tel:+212537324923"><span data-i18n="menu_order">Commander par téléphone</span>&nbsp; ↗</a></div>
+    </section>
+
+    <section class="story" id="maison"><div class="wrap section story-grid">
+      <div class="story-photo" role="img" aria-label="Un plat généreux à partager" data-i18n-aria="story_image_alt"></div>
+      <div class="story-copy"><div class="eyebrow" data-i18n="story_eyebrow">Bienvenue chez Verginia</div><h2 data-i18n="story_title">Les bons repas ont leur place.</h2><p data-i18n="story_copy">Un déjeuner entre amis, un dîner en famille ou une petite faim à combler : Verginia Chicken vous accueille autour d’une cuisine généreuse et de saveurs qu’on aime retrouver.</p><a class="text-link" href="#visiter" data-i18n="story_cta">On vous garde une place&nbsp; ↗</a><div class="story-points"><div class="point"><strong data-i18n="point_family">En famille</strong><span data-i18n="point_share">Des plats à partager</span></div><div class="point"><strong data-i18n="point_choice">À votre façon</strong><span data-i18n="point_takeaway">Sur place ou à emporter</span></div></div></div>
+    </div></section>
+
+    <section class="wrap visit" id="visiter"><div class="visit-card">
+      <div><div class="eyebrow" data-i18n="visit_eyebrow">On se retrouve ?</div><h2 data-i18n="visit_title">Votre table<br>vous attend.</h2><p data-i18n="visit_copy">Passez nous voir à Kénitra ou appelez-nous pour une commande à emporter ou en livraison.</p></div>
+      <div class="visit-info">
+        <div class="info-row"><span data-i18n="address_label">Adresse</span><span data-i18n="address_value">Rue Salah Eddine, Kénitra, Maroc</span></div>
+        <div class="info-row"><span data-i18n="phone_label">Téléphone</span><a href="tel:+212537324923"><bdi>+212 537 324 923</bdi></a></div>
+        <div class="info-row"><span data-i18n="hours_label">Horaires</span><span data-i18n="hours_value">Ouvert 24 h/24, tous les jours</span></div>
+        <div class="visit-actions"><a class="button light" href="tel:+212537324923"><span data-i18n="call_cta">Appeler maintenant</span> ↗</a><a class="button outline" href="https://www.google.com/maps/dir/?api=1&amp;destination=34.2596599%2C-6.5853343" target="_blank" rel="noopener"><span data-i18n="directions_cta">Itinéraire</span> ↗</a></div>
+      </div>
+    </div></section>
+
+    <section class="wrap map-section" aria-label="Emplacement Verginia Chicken sur Google Maps" data-i18n-aria="map_label">
+      <iframe title="Carte Google Maps — Verginia Chicken, Kénitra" data-i18n-title="map_label" src="https://maps.google.com/maps?q=34.2596599%2C-6.5853343&amp;z=17&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    </section>
+
+    <section class="wrap social"><div class="social-top"><div><div class="eyebrow" data-i18n="social_eyebrow">Un petit aperçu</div><h2 data-i18n="social_title">On se retrouve sur Instagram.</h2></div><a class="text-link" href="https://www.instagram.com/verginiachicken/" target="_blank" rel="noopener">@verginiachicken&nbsp; ↗</a></div><div class="social-grid"><a class="social-tile" href="https://www.instagram.com/verginiachicken/" target="_blank" rel="noopener" aria-label="Voir Verginia Chicken sur Instagram" data-i18n-aria="instagram_label"></a><a class="social-tile" href="https://www.instagram.com/verginiachicken/" target="_blank" rel="noopener" aria-label="Voir Verginia Chicken sur Instagram" data-i18n-aria="instagram_label"></a><a class="social-tile" href="https://www.instagram.com/verginiachicken/" target="_blank" rel="noopener" aria-label="Voir Verginia Chicken sur Instagram" data-i18n-aria="instagram_label"></a><a class="social-tile" href="https://www.instagram.com/verginiachicken/" target="_blank" rel="noopener" aria-label="Voir Verginia Chicken sur Instagram" data-i18n-aria="instagram_label"></a></div></section>
+  </main>
+
+  <footer><div class="wrap footer-inner"><a class="brand" href="#accueil"><img class="brand-logo" src="pic_verginia-chik.jpg" alt="Logo Verginia Chicken"><span>Chicken</span></a><span class="footer-note" data-i18n="footer_note">Le goût qui rassemble · Rue Salah Eddine, Kénitra</span><div class="footer-links"><a href="tel:+212537324923" data-i18n="phone_label">Téléphone</a><a href="https://www.google.com/maps/place/Verginia+Chicken/@34.2596002,-6.5854156,17z/data=!4m17!1m10!3m9!1s0xda759e4271da469:0x87704ac7b7d4ef88!2sVerginia+Chicken!8m2!3d34.2596599!4d-6.5853343!10e5!14m1!1BCgIgAQ!16s%2Fg%2F11c0r2wyn1!3m5!1s0xda759e4271da469:0x87704ac7b7d4ef88!8m2!3d34.2596599!4d-6.5853343!16s%2Fg%2F11c0r2wyn1?hl=fr&amp;entry=ttu&amp;g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener" data-i18n="maps_label">Google Maps</a><a href="#accueil" data-i18n="back_top">Retour en haut ↑</a></div></div></footer>
+  <a class="top-link" href="#accueil" id="top-link" aria-label="Retour en haut" data-i18n-aria="back_top">↑</a>
+  <script>
+    const translations={
+      fr:{document_title:"Verginia Chicken — Le goût qui rassemble",meta_description:"Verginia Chicken à Kénitra : plats, paninis, burgers et boissons. Rue Salah Eddine.",language_label:"Choisir la langue",nav_label:"Navigation principale",nav_menu:"La carte",nav_story:"Notre maison",nav_find:"Nous trouver",nav_order:"Commander",hero_eyebrow:"Le poulet comme on l’aime · Kénitra",hero_title:"Le goût qui <em>rassemble.</em>",hero_copy:"Une envie de poulet rôti, de pizza généreuse ou d’un bon plat à partager ? Chez Verginia, on met du cœur dans chaque assiette.",hero_menu_cta:"Découvrir la carte",hero_visit_cta:"Passer nous voir",hero_note:"À savourer sur place, à emporter ou livré",hero_image_alt:"Poulet croustillant servi à table",hero_tag:"Fait pour être partagé",stamp_good:"Bon",stamp_moment:"moment",stamp_taste:"bon goût",stamp_always:"depuis toujours",specialties_label:"Nos spécialités",specialty_chicken:"Poulet rôti <i>✳</i>",specialty_pizza:"Pizzas <i>✳</i>",specialty_pasta:"Pâtes gourmandes <i>✳</i>",specialty_salad:"Salades fraîches <i>✳</i>",menu_eyebrow:"Fait pour se faire plaisir",menu_title:"La carte<br>Verginia.",menu_intro:"Plats généreux, paninis grillés et burgers à partager. Tous les prix sont en dirhams marocains.",menu_dishes:"Nos plats",dish_chicken_skewers:"Plat brochette poulet",dish_sausage_skewers:"Plat brochette saucisses",dish_beef:"Émincé de viande",dish_escalope:"Plat escalope",dish_chicken:"Émincé de poulet",dish_mixed_skewers:"Plat brochette mixte (5)",dish_cordon_bleu:"Cordon bleu",dish_mixed:"Émincé mixte",dish_liver:"Plat foie",menu_paninis:"Nos paninis",panini_seafood:"Panini fruits de mer",panini_mixed:"Panini mixte",panini_chicken:"Panini poulet",panini_bolognese:"Panini bolognaise",panini_tuna:"Panini thon",menu_burgers:"Nos burgers",burger_simple:"Burger simple",burger_cheese:"Cheeseburger",burger_super:"Superburger",burger_royal:"Royal Chicken Burger",burger_chicken:"Chicken Burger",menu_classics:"Les classiques",tajine:"Tajine viande hachée Pil-Pil",couscous:"Couscous",menu_drinks:"Boissons",drink_coffee:"Café capsules",drink_oulmes_half:"Oulmes · ½ L",drink_oulmes_litre:"Oulmes · 1 L",drink_lemonade:"Limonade",drink_water_half:"Eau minérale · ½ L",drink_water_large:"Eau minérale · 1,5 L",drink_tea:"Thé vert",menu_order:"Commander par téléphone",story_image_alt:"Un plat généreux à partager",story_eyebrow:"Bienvenue chez Verginia",story_title:"Les bons repas ont leur place.",story_copy:"Un déjeuner entre amis, un dîner en famille ou une petite faim à combler : Verginia Chicken vous accueille autour d’une cuisine généreuse et de saveurs qu’on aime retrouver.",story_cta:"On vous garde une place&nbsp; ↗",point_family:"En famille",point_share:"Des plats à partager",point_choice:"À votre façon",point_takeaway:"Sur place ou à emporter",visit_eyebrow:"On se retrouve ?",visit_title:"Votre table<br>vous attend.",visit_copy:"Passez nous voir à Kénitra ou appelez-nous pour une commande à emporter ou en livraison.",address_label:"Adresse",address_value:"Rue Salah Eddine, Kénitra, Maroc",phone_label:"Téléphone",hours_label:"Horaires",hours_value:"Ouvert 24 h/24, tous les jours",call_cta:"Appeler maintenant",directions_cta:"Itinéraire",map_label:"Emplacement Verginia Chicken sur Google Maps",instagram_label:"Voir Verginia Chicken sur Instagram",social_eyebrow:"Un petit aperçu",social_title:"On se retrouve sur Instagram.",footer_note:"Le goût qui rassemble · Rue Salah Eddine, Kénitra",maps_label:"Google Maps",back_top:"Retour en haut ↑",menu:"Ouvrir le menu",close_menu:"Fermer le menu",currency:"DH"},
+      en:{document_title:"Verginia Chicken — Good food brings us together",meta_description:"Verginia Chicken in Kenitra: generous plates, paninis, burgers and drinks on Rue Salah Eddine.",language_label:"Choose language",nav_label:"Main navigation",nav_menu:"Menu",nav_story:"Our story",nav_find:"Find us",nav_order:"Order now",hero_eyebrow:"Chicken the way you love it · Kenitra",hero_title:"Good food <em>brings us together.</em>",hero_copy:"Craving roast chicken, a generous pizza or a meal to share? At Verginia, every plate is made with care.",hero_menu_cta:"Explore the menu",hero_visit_cta:"Come visit us",hero_note:"Dine in, takeaway or delivery",hero_image_alt:"Crispy chicken served at the table",hero_tag:"Made to be shared",stamp_good:"Good",stamp_moment:"times",stamp_taste:"great taste",stamp_always:"always",specialties_label:"Our favourites",specialty_chicken:"Roast chicken <i>✳</i>",specialty_pizza:"Pizza <i>✳</i>",specialty_pasta:"Pasta <i>✳</i>",specialty_salad:"Fresh salads <i>✳</i>",menu_eyebrow:"Made for good times",menu_title:"The Verginia<br>menu.",menu_intro:"Generous plates, toasted paninis and burgers to share. All prices are in Moroccan dirhams.",menu_dishes:"Main dishes",dish_chicken_skewers:"Chicken skewer plate",dish_sausage_skewers:"Sausage skewer plate",dish_beef:"Sliced beef",dish_escalope:"Escalope plate",dish_chicken:"Sliced chicken",dish_mixed_skewers:"Mixed skewer plate (5)",dish_cordon_bleu:"Cordon bleu",dish_mixed:"Mixed sliced meat",dish_liver:"Liver plate",menu_paninis:"Paninis",panini_seafood:"Seafood panini",panini_mixed:"Mixed panini",panini_chicken:"Chicken panini",panini_bolognese:"Bolognese panini",panini_tuna:"Tuna panini",menu_burgers:"Burgers",burger_simple:"Classic burger",burger_cheese:"Cheeseburger",burger_super:"Super burger",burger_royal:"Royal Chicken Burger",burger_chicken:"Chicken Burger",menu_classics:"Moroccan classics",tajine:"Minced meat tajine Pil-Pil",couscous:"Couscous",menu_drinks:"Drinks",drink_coffee:"Capsule coffee",drink_oulmes_half:"Oulmes · ½ L",drink_oulmes_litre:"Oulmes · 1 L",drink_lemonade:"Lemonade",drink_water_half:"Mineral water · ½ L",drink_water_large:"Mineral water · 1.5 L",drink_tea:"Green tea",menu_order:"Order by phone",story_image_alt:"A generous meal to share",story_eyebrow:"Welcome to Verginia",story_title:"Good meals belong here.",story_copy:"Lunch with friends, dinner with family or a quick bite: Verginia Chicken welcomes you with generous food and familiar flavours.",story_cta:"Save a seat&nbsp; ↗",point_family:"With family",point_share:"Plates made for sharing",point_choice:"Your way",point_takeaway:"Dine in or take away",visit_eyebrow:"Shall we meet?",visit_title:"Your table<br>is waiting.",visit_copy:"Visit us in Kenitra or call to order takeaway or delivery.",address_label:"Address",address_value:"Rue Salah Eddine, Kenitra, Morocco",phone_label:"Phone",hours_label:"Hours",hours_value:"Open 24 hours, every day",call_cta:"Call now",directions_cta:"Directions",map_label:"Verginia Chicken on Google Maps",instagram_label:"See Verginia Chicken on Instagram",social_eyebrow:"A little look",social_title:"Find us on Instagram.",footer_note:"Good food brings us together · Rue Salah Eddine, Kenitra",maps_label:"Google Maps",back_top:"Back to top ↑",menu:"Open menu",close_menu:"Close menu",currency:"DH"},
+      ar:{document_title:"فيرجينيا تشيكن — نكهة تجمعنا",meta_description:"فيرجينيا تشيكن في القنيطرة: أطباق سخية وبانيني وبرغر ومشروبات في شارع صلاح الدين.",language_label:"اختر اللغة",nav_label:"القائمة الرئيسية",nav_menu:"قائمة الطعام",nav_story:"من نحن",nav_find:"موقعنا",nav_order:"اطلب الآن",hero_eyebrow:"دجاج كما تحبونه · القنيطرة",hero_title:"نكهة <em>تجمعنا.</em>",hero_copy:"هل تشتهون الدجاج المشوي أو البيتزا الغنية أو وجبة نتشاركها؟ في فيرجينيا، نحضر كل طبق بمحبة.",hero_menu_cta:"اكتشفوا القائمة",hero_visit_cta:"زورونا",hero_note:"تناولوا الطعام هنا أو خذوه معكم أو اطلبوا التوصيل",hero_image_alt:"دجاج مقرمش يقدم على المائدة",hero_tag:"نكهة للمشاركة",stamp_good:"لحظات",stamp_moment:"جميلة",stamp_taste:"ومذاق طيب",stamp_always:"دائماً",specialties_label:"أطباقنا المميزة",specialty_chicken:"دجاج مشوي <i>✳</i>",specialty_pizza:"بيتزا <i>✳</i>",specialty_pasta:"أطباق المعكرونة <i>✳</i>",specialty_salad:"سلطات طازجة <i>✳</i>",menu_eyebrow:"اختيارات شهية",menu_title:"قائمة<br>فيرجينيا.",menu_intro:"أطباق سخية، بانيني مشوي وبرغر للمشاركة. الأسعار بالدرهم المغربي.",menu_dishes:"أطباقنا",dish_chicken_skewers:"طبق أسياخ الدجاج",dish_sausage_skewers:"طبق أسياخ النقانق",dish_beef:"شرائح لحم البقر",dish_escalope:"طبق إسكالوب",dish_chicken:"شرائح الدجاج",dish_mixed_skewers:"طبق أسياخ مشكلة (٥)",dish_cordon_bleu:"كوردون بلو",dish_mixed:"شرائح لحم مشكلة",dish_liver:"طبق كبدة",menu_paninis:"بانيني",panini_seafood:"بانيني ثمار البحر",panini_mixed:"بانيني مشكل",panini_chicken:"بانيني دجاج",panini_bolognese:"بانيني بولونيز",panini_tuna:"بانيني تونة",menu_burgers:"برغر",burger_simple:"برغر عادي",burger_cheese:"تشيز برغر",burger_super:"سوبر برغر",burger_royal:"رويال تشيكن برغر",burger_chicken:"تشيكن برغر",menu_classics:"أطباق مغربية",tajine:"طاجين لحم مفروم بيـل بيـل",couscous:"كسكس",menu_drinks:"المشروبات",drink_coffee:"قهوة بالكبسولات",drink_oulmes_half:"أولماس · نصف لتر",drink_oulmes_litre:"أولماس · لتر واحد",drink_lemonade:"ليمونادة",drink_water_half:"ماء معدني · نصف لتر",drink_water_large:"ماء معدني · ١٫٥ لتر",drink_tea:"شاي أخضر",menu_order:"اطلبوا عبر الهاتف",story_image_alt:"طبق شهي للمشاركة",story_eyebrow:"أهلاً بكم في فيرجينيا",story_title:"لوجباتكم مكان هنا.",story_copy:"غداء مع الأصدقاء، عشاء عائلي أو وجبة سريعة: ترحب بكم فيرجينيا تشيكن بأطباق سخية ونكهات تحبونها.",story_cta:"نحجز لكم مكاناً&nbsp; ↗",point_family:"مع العائلة",point_share:"أطباق للمشاركة",point_choice:"على طريقتكم",point_takeaway:"في المطعم أو للطلب الخارجي",visit_eyebrow:"نلتقي قريباً؟",visit_title:"طاولتكم<br>بانتظاركم.",visit_copy:"زورونا في القنيطرة أو اتصلوا لطلب الطعام الخارجي أو التوصيل.",address_label:"العنوان",address_value:"شارع صلاح الدين، القنيطرة، المغرب",phone_label:"الهاتف",hours_label:"ساعات العمل",hours_value:"مفتوح ٢٤ ساعة يومياً",call_cta:"اتصلوا الآن",directions_cta:"الاتجاهات",map_label:"موقع فيرجينيا تشيكن على خرائط Google",instagram_label:"شاهدوا فيرجينيا تشيكن على إنستغرام",social_eyebrow:"لمحة بسيطة",social_title:"تابعونا على إنستغرام.",footer_note:"نكهة تجمعنا · شارع صلاح الدين، القنيطرة",maps_label:"خرائط Google",back_top:"العودة إلى الأعلى ↑",menu:"فتح القائمة",close_menu:"إغلاق القائمة",currency:"درهم"}
+    };
+    Object.assign(translations.fr,{nav_video:"La vidéo",video_eyebrow:"Verginia en vidéo",video_title:"Les bonnes envies, en mouvement.",video_copy:"Découvrez les plats, paninis et burgers de Verginia Chicken à Kénitra.",video_cta:"Voir la carte",video_alt:"Vidéo de présentation de Verginia Chicken",video_fallback:"Votre navigateur ne peut pas lire cette vidéo."});
+    Object.assign(translations.en,{nav_video:"Watch the video",video_eyebrow:"Verginia on video",video_title:"Good food in motion.",video_copy:"Take a look at Verginia Chicken’s plates, paninis and burgers in Kenitra.",video_cta:"View the menu",video_alt:"Verginia Chicken promotional video",video_fallback:"Your browser can’t play this video."});
+    Object.assign(translations.ar,{nav_video:"شاهدوا الفيديو",video_eyebrow:"فيرجينيا في فيديو",video_title:"أطباق شهية في حركة.",video_copy:"اكتشفوا أطباق وبانيني وبرغر فيرجينيا تشيكن في القنيطرة.",video_cta:"شاهدوا القائمة",video_alt:"فيديو تعريفي بفيرجينيا تشيكن",video_fallback:"متصفحكم لا يدعم تشغيل هذا الفيديو."});
+    const setLanguage=(language)=>{
+      const dictionary=translations[language]||translations.fr;
+      document.documentElement.lang=language;
+      document.documentElement.dir=language==="ar"?"rtl":"ltr";
+      document.querySelectorAll("[data-i18n]").forEach(node=>{const key=node.dataset.i18n;if(dictionary[key]!==undefined)node.innerHTML=dictionary[key]});
+      document.querySelectorAll("[data-i18n-aria]").forEach(node=>{const key=node.dataset.i18nAria;if(dictionary[key]!==undefined)node.setAttribute("aria-label",dictionary[key])});
+      document.querySelectorAll("[data-i18n-title]").forEach(node=>{const key=node.dataset.i18nTitle;if(dictionary[key]!==undefined)node.setAttribute("title",dictionary[key])});
+      document.querySelectorAll(".menu-price").forEach(node=>node.textContent=`${node.dataset.price} ${dictionary.currency}`);
+      document.querySelectorAll("[data-lang]").forEach(button=>button.setAttribute("aria-pressed",String(button.dataset.lang===language)));
+      document.querySelectorAll("#nav-links a").forEach(link=>link.setAttribute("aria-label",link.textContent.trim()));
+      document.querySelectorAll(".brand").forEach(link=>link.setAttribute("aria-label",language==="ar"?"فيرجينيا تشيكن":language==="en"?"Verginia Chicken home":"Verginia Chicken, accueil"));
+      document.querySelectorAll(".brand-logo").forEach(image=>image.alt=language==="ar"?"شعار فيرجينيا تشيكن":language==="en"?"Verginia Chicken logo":"Logo Verginia Chicken");
+      document.querySelectorAll(".menu-category").forEach(section=>{const heading=section.querySelector("h3");if(heading)section.setAttribute("aria-label",heading.textContent.trim())});
+      document.querySelectorAll(".menu-category h3").forEach(heading=>heading.id&&heading.parentElement.setAttribute("aria-labelledby",heading.id));
+      document.querySelector("meta[name='description']").content=dictionary.meta_description||dictionary.menu_intro;
+      document.title=dictionary.document_title||"Verginia Chicken";
+      const activeLanguage=language;
+      document.querySelectorAll("[data-lang]").forEach(button=>button.setAttribute("aria-label",button.dataset.lang===activeLanguage?`${button.textContent}, selected`:`${button.textContent}, switch language`));
+      try{localStorage.setItem("verginia-language",language)}catch(error){}
+    };
+    document.querySelectorAll("[data-lang]").forEach(button=>button.addEventListener("click",()=>setLanguage(button.dataset.lang)));
+    let savedLanguage="fr";try{savedLanguage=localStorage.getItem("verginia-language")||"fr"}catch(error){}
+    setLanguage(savedLanguage);
+    const toggle=document.getElementById('menu-toggle');
+    const nav=document.getElementById('nav-links');
+    toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?translations[document.documentElement.lang].close_menu:translations[document.documentElement.lang].menu);toggle.textContent=open?'×':'☰'});
+    nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');toggle.setAttribute('aria-label',translations[document.documentElement.lang].menu);toggle.textContent='☰'}));
+    const topLink=document.getElementById('top-link');
+    window.addEventListener('scroll',()=>topLink.classList.toggle('show',window.scrollY>500),{passive:true});
+  </script>
+</body>
+</html>
