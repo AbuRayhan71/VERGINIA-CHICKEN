@@ -91,6 +91,34 @@
     .menu-category.drinks{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;column-gap:35px}
     .menu-category.drinks h3{grid-column:1/-1}
     .menu-category.drinks .menu-item:nth-last-child(-n+3){border-bottom:0}
+    .menu-catalog{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+    .menu-category{display:contents}
+    .menu-category h3{grid-column:1/-1;margin:28px 0 0;padding-bottom:12px;border-bottom:1px solid #37312b;font-size:22px;letter-spacing:.06em}
+    .menu-category h3:first-child{margin-top:0}
+    .menu-category .category-image{display:none}
+    .menu-item{display:flex;flex-direction:column;align-items:stretch;justify-content:space-between;gap:0;min-height:310px;padding:0 0 14px;background:#211d19;border:1px solid #39332c;border-radius:16px;overflow:hidden;transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease}
+    .menu-item:hover{transform:translateY(-5px);border-color:#ff9f0a;box-shadow:0 16px 34px #09080770}
+    .menu-item:before{content:'';display:block;width:100%;height:205px;background-position:center;background-size:cover;transition:transform .45s ease}
+    .menu-item:hover:before{transform:scale(1.035)}
+    .menu-category:nth-child(1) .menu-item:before{background-image:url('https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=900&q=85')}
+    .menu-category:nth-child(2) .menu-item:before{background-image:url('https://images.unsplash.com/photo-1553909489-cd47e0ef937f?auto=format&fit=crop&w=900&q=85')}
+    .menu-category:nth-child(3) .menu-item:before{background-image:url('https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=85')}
+    .menu-category:nth-child(4) .menu-item:before{background-image:url('https://wallpapers.com/images/file/famous-moroccan-dish-tajine-y3gumgtt5s0kcltt.jpg')}
+    .menu-category:nth-child(5) .menu-item:before{background-image:url('https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85')}
+    .menu-item span:first-child{flex:initial;padding:14px 15px 8px;font-size:16px;font-weight:700;line-height:1.35;color:#fffaf1}
+    .menu-price{align-self:flex-start;margin:4px 15px 0;background:#f69a0b;color:#191613;font-size:15px;padding:7px 12px}
+    .menu-category.drinks .menu-item:nth-last-child(-n+3){border-bottom:1px solid #39332c}
+    .menu-category .category-image{display:block;grid-column:1/-1;height:190px;margin:0 0 2px;border-radius:14px;background-position:center 48%;background-size:cover}
+    .menu-category .category-image:after{background:linear-gradient(0deg,#17171435,transparent 65%)}
+    .menu-item:before{display:none}
+    .menu-category:nth-child(1) .category-image{background-image:url('https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=1200&q=88')}
+    .menu-category:nth-child(2) .category-image{background-image:url('https://images.bolt.eu/store/2025/2025-07-04/09594eb8-f8d5-4b34-87b0-59d3f2c00bd0.jpeg')}
+    .menu-category:nth-child(3) .category-image{background-image:url('https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1200&q=88')}
+    .menu-category:nth-child(4) .category-image{background-image:url('https://wallpapers.com/images/file/famous-moroccan-dish-tajine-y3gumgtt5s0kcltt.jpg')}
+    .menu-category:nth-child(5) .category-image{background-image:url('https://images.unsplash.com/photo-1513558161293-cdaf765edfd7?auto=format&fit=crop&w=1200&q=88')}
+    .menu-catalog{gap:28px 18px}
+    @media(max-width:620px){.menu-category .category-image{height:155px}.menu-catalog{gap:20px 10px}}
+    @media(max-width:850px){.menu-catalog{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.menu-item{min-height:285px}.menu-item:before{height:180px}}
     @media(max-width:620px){.menu-catalog{grid-template-columns:1fr;gap:12px}.menu-category{padding:22px 18px 14px}.menu-category.drinks{grid-column:auto;display:block}.menu-category.drinks h3{grid-column:auto}.menu-category.drinks .menu-item:nth-last-child(-n+3){border-bottom:1px solid #ffffff22}.menu-category.drinks .menu-item:last-child{border-bottom:0}}
     .language-switch{display:flex;align-items:center;gap:3px;padding:4px;background:#ffffff14;border:1px solid #ffffff28;border-radius:999px;flex-shrink:0}
     .language-switch button{border:0;border-radius:999px;background:transparent;color:#deded8;padding:7px 9px;font-size:10px;font-weight:800;letter-spacing:.04em;cursor:pointer;min-width:34px}
@@ -111,22 +139,49 @@
     [dir="rtl"] .top-link{right:auto;left:20px}
     @media(max-width:850px){.language-switch{margin-left:auto;margin-right:9px}[dir="rtl"] .language-switch{margin-right:auto;margin-left:9px}[dir="rtl"] .visit-info{padding-right:25px}}
     @media(max-width:620px){.language-switch{gap:0;padding:3px;margin-right:6px}.language-switch button{min-width:30px;padding:7px 6px;font-size:9px}[dir="rtl"] .language-switch{margin-left:6px;margin-right:0}[dir="rtl"] .visit-info{border-right:0;padding-right:0}.nav-links{direction:inherit}}
-    .promo-video{display:grid;grid-template-columns:1fr minmax(250px,340px);gap:48px;align-items:center;background:var(--ink);color:#fff;padding:48px 56px;margin-top:54px;margin-bottom:36px;border-radius:12px}
-    .promo-video .eyebrow{color:var(--gold);margin-bottom:14px}
-    .promo-video h2{font:800 clamp(35px,4.5vw,56px)/.98 var(--sans);text-transform:uppercase;letter-spacing:-.07em;margin:0 0 15px}
-    .promo-video p{max-width:440px;color:#d1d0c9;line-height:1.75;font-size:14px;margin:0 0 24px}
-    .promo-video .button{width:max-content}
-    .promo-video video{display:block;width:100%;max-height:600px;aspect-ratio:768/1100;object-fit:cover;object-position:top;background:#080807;border:2px solid var(--gold);border-radius:9px}
-    [dir="rtl"] .promo-video{direction:rtl}
-    @media(max-width:850px){.promo-video{grid-template-columns:1fr minmax(220px,300px);gap:28px;padding:38px}}
-    @media(max-width:620px){.promo-video{grid-template-columns:1fr;margin:32px 18px;padding:28px 22px;gap:24px}.promo-video video{width:min(100%,310px);margin:auto}.promo-video h2{font-size:38px}}
+    .category-image{height:180px;margin:0 -26px 18px;background-position:center;background-size:cover;position:relative;overflow:hidden}
+    .category-image:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#17171455,transparent 60%)}
+    .menu-category{transition:transform .35s ease,box-shadow .35s ease}
+    .menu-category:hover{transform:translateY(-5px);box-shadow:0 16px 38px #17171425}
+    .menu-category:nth-child(1) .category-image{background-image:url('https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=900&q=85')}
+    .menu-category:nth-child(2) .category-image{background-image:url('https://images.unsplash.com/photo-1553909489-cd47e0ef937f?auto=format&fit=crop&w=900&q=85')}
+    .menu-category:nth-child(3) .category-image{background-image:url('https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=85')}
+    .menu-category:nth-child(4) .category-image{background-image:url('https://wallpapers.com/images/file/famous-moroccan-dish-tajine-y3gumgtt5s0kcltt.jpg')}
+    .menu-category:nth-child(5) .category-image{background-image:url('https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=85')}
+    .menu-category.drinks .category-image{grid-column:1/-1}
+    .menu-category.drinks{padding-top:25px}
+    .menu-category.drinks .category-image{margin-top:0}
+    .menu-category.drinks .menu-item:nth-last-child(-n+3){border-bottom:0}
+    .reveal{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s ease}
+    .reveal.is-visible{opacity:1;transform:translateY(0)}
+    .menu-category:nth-child(2){transition-delay:.06s}.menu-category:nth-child(3){transition-delay:.12s}.menu-category:nth-child(4){transition-delay:.18s}
+    @media(max-width:620px){.menu-catalog{grid-template-columns:1fr 1fr;gap:10px}.menu-category h3{font-size:18px;margin-top:20px}.menu-item{min-height:235px;border-radius:12px}.menu-item:before{height:140px}.menu-item span:first-child{font-size:13px;padding:11px 10px 6px}.menu-price{font-size:13px;margin-left:10px;margin-right:10px;padding:6px 9px}.category-image{height:160px;margin-left:-18px;margin-right:-18px}.menu-category.drinks .category-image{grid-column:auto}.menu-category.drinks .menu-item:nth-last-child(-n+3){border-bottom:1px solid #ffffff22}.menu-category.drinks .menu-item:last-child{border-bottom:0}}
+    @media(prefers-reduced-motion:reduce){.reveal,.menu-category{transition:none!important;transform:none!important}.reveal{opacity:1}}
+    .menu-shortcuts{display:flex;gap:9px;overflow-x:auto;padding:8px 0 20px;margin:10px 0 22px;scrollbar-width:thin}
+    .menu-shortcuts a{flex:0 0 auto;border:1px solid #ded8cc;border-radius:999px;padding:10px 15px;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;transition:background .2s,border-color .2s,color .2s}
+    .menu-shortcuts a:hover,.menu-shortcuts a:focus-visible{background:#f69a0b;border-color:#f69a0b;color:#191613}
+    .menu-catalog{display:block}
+    .menu-category{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;background:transparent;color:var(--ink);margin:0 0 52px;padding:0;overflow:visible}
+    .menu-category:after{display:none}
+    .menu-category h3{grid-column:1/-1;color:var(--ink);font-size:clamp(26px,3vw,38px);margin:0 0 8px;padding:0 0 12px;border-bottom:1px solid #d8d1c4;letter-spacing:-.04em}
+    .menu-category .category-image{grid-column:1/-1;height:clamp(200px,28vw,360px);margin:0 0 10px;border-radius:14px;background-size:cover;background-position:center}
+    .menu-category .category-image img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 48%;border-radius:inherit}
+    .menu-item{display:flex;min-height:104px;flex-direction:row;align-items:center;justify-content:space-between;gap:12px;padding:16px;background:#211d19;border:1px solid #39332c;border-radius:12px;transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+    .menu-item:before{display:none}
+    .menu-item:hover{transform:translateY(-3px);border-color:#f69a0b;box-shadow:0 12px 24px #17171418}
+    .menu-item span:first-child{padding:0;color:#fffaf1;font-size:15px;line-height:1.35}
+    .menu-price{margin:0;flex:0 0 auto}
+    .menu-category.drinks{grid-template-columns:repeat(3,minmax(0,1fr));padding-top:0}
+    .menu-category.drinks h3,.menu-category.drinks .category-image{grid-column:1/-1}
+    @media(max-width:850px){.menu-category,.menu-category.drinks{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.menu-category .category-image{height:240px}}
+    @media(max-width:620px){.menu-category,.menu-category.drinks{grid-template-columns:1fr 1fr;margin-bottom:38px}.menu-category .category-image{height:190px}.menu-item{min-height:90px;padding:12px;align-items:flex-start;flex-direction:column;gap:8px}.menu-item span:first-child{padding:0;font-size:13px}.menu-price{margin:0;font-size:12px}.menu-shortcuts a{font-size:10px;padding:9px 12px}}
   </style>
 </head>
 <body>
   <header class="wrap nav">
     <a class="brand" href="#accueil" aria-label="Verginia Chicken, accueil"><img class="brand-logo" src="pic_verginia-chik.jpg" alt="Logo Verginia Chicken"><span>Chicken</span></a>
     <nav class="nav-links" id="nav-links" aria-label="Navigation principale" data-i18n-aria="nav_label">
-      <a href="#carte" data-i18n="nav_menu">La carte</a><a href="#video" data-i18n="nav_video">La vidéo</a><a href="#maison" data-i18n="nav_story">Notre maison</a><a href="#visiter" data-i18n="nav_find">Nous trouver</a>
+      <a href="#carte" data-i18n="nav_menu">La carte</a><a href="#maison" data-i18n="nav_story">Notre maison</a><a href="#visiter" data-i18n="nav_find">Nous trouver</a>
       <a class="nav-cta" href="tel:+212537324923"><span data-i18n="nav_order">Commander</span> <span aria-hidden="true">↗</span></a>
     </nav>
     <div class="language-switch" role="group" aria-label="Choisir la langue" data-i18n-aria="language_label">
@@ -150,17 +205,13 @@
       </div>
     </section>
 
-    <section class="wrap promo-video" id="video" aria-labelledby="promo-video-title">
-      <div><div class="eyebrow" data-i18n="video_eyebrow">Verginia en vidéo</div><h2 id="promo-video-title" data-i18n="video_title">Les bonnes envies, en mouvement.</h2><p data-i18n="video_copy">Découvrez les plats, paninis et burgers de Verginia Chicken à Kénitra.</p><a class="button" href="#carte"><span data-i18n="video_cta">Voir la carte</span> ↘</a></div>
-      <video controls playsinline preload="metadata" aria-label="Vidéo de présentation de Verginia Chicken" data-i18n-aria="video_alt"><source src="verginia-promo.mp4" type="video/mp4"><span data-i18n="video_fallback">Votre navigateur ne peut pas lire cette vidéo.</span></video>
-    </section>
-
     <div class="ticker" aria-label="Nos spécialités" data-i18n-aria="specialties_label"><div class="wrap ticker-inner"><span class="ticker-item" data-i18n="specialty_chicken">Poulet rôti <i>✳</i></span><span class="ticker-item" data-i18n="specialty_pizza">Pizzas <i>✳</i></span><span class="ticker-item" data-i18n="specialty_pasta">Pâtes gourmandes <i>✳</i></span><span class="ticker-item" data-i18n="specialty_salad">Salades fraîches <i>✳</i></span></div></div>
 
     <section class="wrap section" id="carte">
       <div class="section-head"><div><div class="eyebrow" data-i18n="menu_eyebrow">Fait pour se faire plaisir</div><h2 data-i18n="menu_title">La carte<br>Verginia.</h2></div><p class="section-intro" data-i18n="menu_intro">Plats généreux, paninis grillés et burgers à partager. Tous les prix sont en dirhams marocains.</p></div>
+      <nav class="menu-shortcuts" aria-label="Catégories du menu" data-i18n-aria="menu_categories_label"><a href="#menu-plats" data-i18n="menu_dishes">Nos plats</a><a href="#menu-panini" data-i18n="menu_paninis">Nos paninis</a><a href="#menu-burgers" data-i18n="menu_burgers">Nos burgers</a><a href="#menu-tradition" data-i18n="menu_classics">Les classiques</a><a href="#menu-boissons" data-i18n="menu_drinks">Boissons</a></nav>
       <div class="menu-catalog">
-        <section class="menu-category" aria-labelledby="menu-plats"><h3 id="menu-plats" data-i18n="menu_dishes">Nos plats</h3>
+        <section class="menu-category" aria-labelledby="menu-plats"><h3 id="menu-plats" data-i18n="menu_dishes">Nos plats</h3><div class="category-image" role="img" aria-label="Assiette de poulet croustillant"></div>
           <div class="menu-item"><span data-i18n="dish_chicken_skewers">Plat brochette poulet</span><span class="menu-price" data-price="50">50 DH</span></div>
           <div class="menu-item"><span data-i18n="dish_sausage_skewers">Plat brochette saucisses</span><span class="menu-price" data-price="50">50 DH</span></div>
           <div class="menu-item"><span data-i18n="dish_beef">Émincé de viande</span><span class="menu-price" data-price="60">60 DH</span></div>
@@ -171,25 +222,25 @@
           <div class="menu-item"><span data-i18n="dish_mixed">Émincé mixte</span><span class="menu-price" data-price="70">70 DH</span></div>
           <div class="menu-item"><span data-i18n="dish_liver">Plat foie</span><span class="menu-price" data-price="60">60 DH</span></div>
         </section>
-        <section class="menu-category" aria-labelledby="menu-panini"><h3 id="menu-panini" data-i18n="menu_paninis">Nos paninis</h3>
+        <section class="menu-category" aria-labelledby="menu-panini"><h3 id="menu-panini" data-i18n="menu_paninis">Nos paninis</h3><div class="category-image"><img src="https://images.bolt.eu/store/2025/2025-07-04/09594eb8-f8d5-4b34-87b0-59d3f2c00bd0.jpeg" alt="Paninis grillés garnis, servis sur une planche"></div>
           <div class="menu-item"><span data-i18n="panini_seafood">Panini fruits de mer</span><span class="menu-price" data-price="45">45 DH</span></div>
           <div class="menu-item"><span data-i18n="panini_mixed">Panini mixte</span><span class="menu-price" data-price="30">30 DH</span></div>
           <div class="menu-item"><span data-i18n="panini_chicken">Panini poulet</span><span class="menu-price" data-price="25">25 DH</span></div>
           <div class="menu-item"><span data-i18n="panini_bolognese">Panini bolognaise</span><span class="menu-price" data-price="25">25 DH</span></div>
           <div class="menu-item"><span data-i18n="panini_tuna">Panini thon</span><span class="menu-price" data-price="25">25 DH</span></div>
         </section>
-        <section class="menu-category" aria-labelledby="menu-burgers"><h3 id="menu-burgers" data-i18n="menu_burgers">Nos burgers</h3>
+        <section class="menu-category" aria-labelledby="menu-burgers"><h3 id="menu-burgers" data-i18n="menu_burgers">Nos burgers</h3><div class="category-image" role="img" aria-label="Burger gourmand"></div>
           <div class="menu-item"><span data-i18n="burger_simple">Burger simple</span><span class="menu-price" data-price="25">25 DH</span></div>
           <div class="menu-item"><span data-i18n="burger_cheese">Cheeseburger</span><span class="menu-price" data-price="30">30 DH</span></div>
           <div class="menu-item"><span data-i18n="burger_super">Superburger</span><span class="menu-price" data-price="45">45 DH</span></div>
           <div class="menu-item"><span data-i18n="burger_royal">Royal Chicken Burger</span><span class="menu-price" data-price="45">45 DH</span></div>
           <div class="menu-item"><span data-i18n="burger_chicken">Chicken Burger</span><span class="menu-price" data-price="30">30 DH</span></div>
         </section>
-        <section class="menu-category" aria-labelledby="menu-tradition"><h3 id="menu-tradition" data-i18n="menu_classics">Les classiques</h3>
+        <section class="menu-category" aria-labelledby="menu-tradition"><h3 id="menu-tradition" data-i18n="menu_classics">Les classiques</h3><div class="category-image" role="img" aria-label="Tajine marocain traditionnel"></div>
           <div class="menu-item"><span data-i18n="tajine">Tajine viande hachée Pil-Pil</span><span class="menu-price" data-price="40">40 DH</span></div>
           <div class="menu-item"><span data-i18n="couscous">Couscous</span><span class="menu-price" data-price="40">40 DH</span></div>
         </section>
-        <section class="menu-category drinks" aria-labelledby="menu-boissons"><h3 id="menu-boissons" data-i18n="menu_drinks">Boissons</h3>
+        <section class="menu-category drinks" aria-labelledby="menu-boissons"><h3 id="menu-boissons" data-i18n="menu_drinks">Boissons</h3><div class="category-image" role="img" aria-label="Boissons fraîches"></div>
           <div class="menu-item"><span data-i18n="drink_coffee">Café capsules</span><span class="menu-price" data-price="12">12 DH</span></div>
           <div class="menu-item"><span data-i18n="drink_oulmes_half">Oulmes · ½ L</span><span class="menu-price" data-price="8">8 DH</span></div>
           <div class="menu-item"><span data-i18n="drink_oulmes_litre">Oulmes · 1 L</span><span class="menu-price" data-price="12">12 DH</span></div>
@@ -232,9 +283,9 @@
       en:{document_title:"Verginia Chicken — Good food brings us together",meta_description:"Verginia Chicken in Kenitra: generous plates, paninis, burgers and drinks on Rue Salah Eddine.",language_label:"Choose language",nav_label:"Main navigation",nav_menu:"Menu",nav_story:"Our story",nav_find:"Find us",nav_order:"Order now",hero_eyebrow:"Chicken the way you love it · Kenitra",hero_title:"Good food <em>brings us together.</em>",hero_copy:"Craving roast chicken, a generous pizza or a meal to share? At Verginia, every plate is made with care.",hero_menu_cta:"Explore the menu",hero_visit_cta:"Come visit us",hero_note:"Dine in, takeaway or delivery",hero_image_alt:"Crispy chicken served at the table",hero_tag:"Made to be shared",stamp_good:"Good",stamp_moment:"times",stamp_taste:"great taste",stamp_always:"always",specialties_label:"Our favourites",specialty_chicken:"Roast chicken <i>✳</i>",specialty_pizza:"Pizza <i>✳</i>",specialty_pasta:"Pasta <i>✳</i>",specialty_salad:"Fresh salads <i>✳</i>",menu_eyebrow:"Made for good times",menu_title:"The Verginia<br>menu.",menu_intro:"Generous plates, toasted paninis and burgers to share. All prices are in Moroccan dirhams.",menu_dishes:"Main dishes",dish_chicken_skewers:"Chicken skewer plate",dish_sausage_skewers:"Sausage skewer plate",dish_beef:"Sliced beef",dish_escalope:"Escalope plate",dish_chicken:"Sliced chicken",dish_mixed_skewers:"Mixed skewer plate (5)",dish_cordon_bleu:"Cordon bleu",dish_mixed:"Mixed sliced meat",dish_liver:"Liver plate",menu_paninis:"Paninis",panini_seafood:"Seafood panini",panini_mixed:"Mixed panini",panini_chicken:"Chicken panini",panini_bolognese:"Bolognese panini",panini_tuna:"Tuna panini",menu_burgers:"Burgers",burger_simple:"Classic burger",burger_cheese:"Cheeseburger",burger_super:"Super burger",burger_royal:"Royal Chicken Burger",burger_chicken:"Chicken Burger",menu_classics:"Moroccan classics",tajine:"Minced meat tajine Pil-Pil",couscous:"Couscous",menu_drinks:"Drinks",drink_coffee:"Capsule coffee",drink_oulmes_half:"Oulmes · ½ L",drink_oulmes_litre:"Oulmes · 1 L",drink_lemonade:"Lemonade",drink_water_half:"Mineral water · ½ L",drink_water_large:"Mineral water · 1.5 L",drink_tea:"Green tea",menu_order:"Order by phone",story_image_alt:"A generous meal to share",story_eyebrow:"Welcome to Verginia",story_title:"Good meals belong here.",story_copy:"Lunch with friends, dinner with family or a quick bite: Verginia Chicken welcomes you with generous food and familiar flavours.",story_cta:"Save a seat&nbsp; ↗",point_family:"With family",point_share:"Plates made for sharing",point_choice:"Your way",point_takeaway:"Dine in or take away",visit_eyebrow:"Shall we meet?",visit_title:"Your table<br>is waiting.",visit_copy:"Visit us in Kenitra or call to order takeaway or delivery.",address_label:"Address",address_value:"Rue Salah Eddine, Kenitra, Morocco",phone_label:"Phone",hours_label:"Hours",hours_value:"Open 24 hours, every day",call_cta:"Call now",directions_cta:"Directions",map_label:"Verginia Chicken on Google Maps",instagram_label:"See Verginia Chicken on Instagram",social_eyebrow:"A little look",social_title:"Find us on Instagram.",footer_note:"Good food brings us together · Rue Salah Eddine, Kenitra",maps_label:"Google Maps",back_top:"Back to top ↑",menu:"Open menu",close_menu:"Close menu",currency:"DH"},
       ar:{document_title:"فيرجينيا تشيكن — نكهة تجمعنا",meta_description:"فيرجينيا تشيكن في القنيطرة: أطباق سخية وبانيني وبرغر ومشروبات في شارع صلاح الدين.",language_label:"اختر اللغة",nav_label:"القائمة الرئيسية",nav_menu:"قائمة الطعام",nav_story:"من نحن",nav_find:"موقعنا",nav_order:"اطلب الآن",hero_eyebrow:"دجاج كما تحبونه · القنيطرة",hero_title:"نكهة <em>تجمعنا.</em>",hero_copy:"هل تشتهون الدجاج المشوي أو البيتزا الغنية أو وجبة نتشاركها؟ في فيرجينيا، نحضر كل طبق بمحبة.",hero_menu_cta:"اكتشفوا القائمة",hero_visit_cta:"زورونا",hero_note:"تناولوا الطعام هنا أو خذوه معكم أو اطلبوا التوصيل",hero_image_alt:"دجاج مقرمش يقدم على المائدة",hero_tag:"نكهة للمشاركة",stamp_good:"لحظات",stamp_moment:"جميلة",stamp_taste:"ومذاق طيب",stamp_always:"دائماً",specialties_label:"أطباقنا المميزة",specialty_chicken:"دجاج مشوي <i>✳</i>",specialty_pizza:"بيتزا <i>✳</i>",specialty_pasta:"أطباق المعكرونة <i>✳</i>",specialty_salad:"سلطات طازجة <i>✳</i>",menu_eyebrow:"اختيارات شهية",menu_title:"قائمة<br>فيرجينيا.",menu_intro:"أطباق سخية، بانيني مشوي وبرغر للمشاركة. الأسعار بالدرهم المغربي.",menu_dishes:"أطباقنا",dish_chicken_skewers:"طبق أسياخ الدجاج",dish_sausage_skewers:"طبق أسياخ النقانق",dish_beef:"شرائح لحم البقر",dish_escalope:"طبق إسكالوب",dish_chicken:"شرائح الدجاج",dish_mixed_skewers:"طبق أسياخ مشكلة (٥)",dish_cordon_bleu:"كوردون بلو",dish_mixed:"شرائح لحم مشكلة",dish_liver:"طبق كبدة",menu_paninis:"بانيني",panini_seafood:"بانيني ثمار البحر",panini_mixed:"بانيني مشكل",panini_chicken:"بانيني دجاج",panini_bolognese:"بانيني بولونيز",panini_tuna:"بانيني تونة",menu_burgers:"برغر",burger_simple:"برغر عادي",burger_cheese:"تشيز برغر",burger_super:"سوبر برغر",burger_royal:"رويال تشيكن برغر",burger_chicken:"تشيكن برغر",menu_classics:"أطباق مغربية",tajine:"طاجين لحم مفروم بيـل بيـل",couscous:"كسكس",menu_drinks:"المشروبات",drink_coffee:"قهوة بالكبسولات",drink_oulmes_half:"أولماس · نصف لتر",drink_oulmes_litre:"أولماس · لتر واحد",drink_lemonade:"ليمونادة",drink_water_half:"ماء معدني · نصف لتر",drink_water_large:"ماء معدني · ١٫٥ لتر",drink_tea:"شاي أخضر",menu_order:"اطلبوا عبر الهاتف",story_image_alt:"طبق شهي للمشاركة",story_eyebrow:"أهلاً بكم في فيرجينيا",story_title:"لوجباتكم مكان هنا.",story_copy:"غداء مع الأصدقاء، عشاء عائلي أو وجبة سريعة: ترحب بكم فيرجينيا تشيكن بأطباق سخية ونكهات تحبونها.",story_cta:"نحجز لكم مكاناً&nbsp; ↗",point_family:"مع العائلة",point_share:"أطباق للمشاركة",point_choice:"على طريقتكم",point_takeaway:"في المطعم أو للطلب الخارجي",visit_eyebrow:"نلتقي قريباً؟",visit_title:"طاولتكم<br>بانتظاركم.",visit_copy:"زورونا في القنيطرة أو اتصلوا لطلب الطعام الخارجي أو التوصيل.",address_label:"العنوان",address_value:"شارع صلاح الدين، القنيطرة، المغرب",phone_label:"الهاتف",hours_label:"ساعات العمل",hours_value:"مفتوح ٢٤ ساعة يومياً",call_cta:"اتصلوا الآن",directions_cta:"الاتجاهات",map_label:"موقع فيرجينيا تشيكن على خرائط Google",instagram_label:"شاهدوا فيرجينيا تشيكن على إنستغرام",social_eyebrow:"لمحة بسيطة",social_title:"تابعونا على إنستغرام.",footer_note:"نكهة تجمعنا · شارع صلاح الدين، القنيطرة",maps_label:"خرائط Google",back_top:"العودة إلى الأعلى ↑",menu:"فتح القائمة",close_menu:"إغلاق القائمة",currency:"درهم"}
     };
-    Object.assign(translations.fr,{nav_video:"La vidéo",video_eyebrow:"Verginia en vidéo",video_title:"Les bonnes envies, en mouvement.",video_copy:"Découvrez les plats, paninis et burgers de Verginia Chicken à Kénitra.",video_cta:"Voir la carte",video_alt:"Vidéo de présentation de Verginia Chicken",video_fallback:"Votre navigateur ne peut pas lire cette vidéo."});
-    Object.assign(translations.en,{nav_video:"Watch the video",video_eyebrow:"Verginia on video",video_title:"Good food in motion.",video_copy:"Take a look at Verginia Chicken’s plates, paninis and burgers in Kenitra.",video_cta:"View the menu",video_alt:"Verginia Chicken promotional video",video_fallback:"Your browser can’t play this video."});
-    Object.assign(translations.ar,{nav_video:"شاهدوا الفيديو",video_eyebrow:"فيرجينيا في فيديو",video_title:"أطباق شهية في حركة.",video_copy:"اكتشفوا أطباق وبانيني وبرغر فيرجينيا تشيكن في القنيطرة.",video_cta:"شاهدوا القائمة",video_alt:"فيديو تعريفي بفيرجينيا تشيكن",video_fallback:"متصفحكم لا يدعم تشغيل هذا الفيديو."});
+                Object.assign(translations.fr,{menu_categories_label:"Catégories du menu"});
+    Object.assign(translations.en,{menu_categories_label:"Menu categories"});
+    Object.assign(translations.ar,{menu_categories_label:"أقسام القائمة"});
     const setLanguage=(language)=>{
       const dictionary=translations[language]||translations.fr;
       document.documentElement.lang=language;
@@ -258,6 +309,9 @@
     document.querySelectorAll("[data-lang]").forEach(button=>button.addEventListener("click",()=>setLanguage(button.dataset.lang)));
     let savedLanguage="fr";try{savedLanguage=localStorage.getItem("verginia-language")||"fr"}catch(error){}
     setLanguage(savedLanguage);
+    document.querySelectorAll(".menu-item,.story-grid,.visit-card,.social").forEach(node=>node.classList.add("reveal"));
+    const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("is-visible");revealObserver.unobserve(entry.target)}}),{threshold:0.12});
+    document.querySelectorAll(".reveal").forEach(node=>revealObserver.observe(node));
     const toggle=document.getElementById('menu-toggle');
     const nav=document.getElementById('nav-links');
     toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?translations[document.documentElement.lang].close_menu:translations[document.documentElement.lang].menu);toggle.textContent=open?'×':'☰'});
